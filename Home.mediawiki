@@ -1,0 +1,43 @@
+Welcome to the nut_knob wiki!
+
+For now just for public comment -- not content yet.
+
+* Is this media wiki markup, that would be nice
+
+{| class="wikitable"
+|-valign="top"
+|What
+|Terminal
+|Instrumentino
+<!-------------------------------->
+|-valign="top"
+|Terminal show send recieve
+|Yes
+|?
+<!-------------------------------->
+<!--------------------------------
+|-valign="top"
+|aaa
+|bbb
+|ccc
+<!-------------------------------->
+|-valign="top"
+|aaa
+|bbb
+|ccc
+<!--------------------------------
+|-valign="top"
+|ddd
+|eee
+|fff
+<!-------------------------------->
+|-valign="top"
+|
+|
+|
+<!-------------------------------->
+<!--------------------------------
+<!--------------------------------
+<!-------------------------------->
+|}
+
