@@ -2,6 +2,8 @@ Welcome to the nut_knob wiki!
 
 For now just for public comment -- not content yet.
 
+Test H1
+== Can I see it ==
 * Is this media wiki markup, that would be nice
 
 {| class="wikitable"
